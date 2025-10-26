@@ -1,0 +1,13 @@
+# Web Scraping
+scrapfly-sdk>=0.8.0
+parsel>=1.8.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Optional: for additional analysis
+# requests>=2.31.0
+
